@@ -3,6 +3,8 @@
 Spectral Split is a modern web application that allows you to easily separate vocals, drums, bass, and other instruments from audio files. 
 
 It uses the free, in-browser HTDemucs AI model via `demucs-web` and `onnxruntime-web`. This means audio processing and stem separation are performed entirely on your device for complete privacy and require no API keys or backend processing fees.
+<img width="1482" height="780" alt="image" src="https://github.com/user-attachments/assets/e934a45f-0029-4357-ad7b-65ed8325b9fb" />
+
 
 ## Features
 
